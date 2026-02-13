@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8090视频解析</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            margin: 0;
+            padding: 20px;
+            width: 758px;
+            height: 160px;
+            margin: 0 auto;
+        }
+        .header {
+            font-size: 30px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .input-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .input-label {
+            font-size: 20px;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        .url-input {
+            width: 400px;
+            padding: 5px 10px;
+            font-family: "Microsoft YaHei", sans-serif;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .button {
+            padding: 5px 15px;
+            margin-left: 10px;
+            cursor: pointer;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">8090视 频 解 析</div>
+    
+    <div class="input-container">
+        <span class="input-label">视 频 链 接:</span>
+        <input type="text" id="videoUrl" class="url-input" placeholder="请输入视频链接">
+        <button class="button" onclick="playVideo()">播 放</button>
+        <button class="button" onclick="clearInput()">清 空</button>
+    </div>
+
+    <script>
+        function playVideo() {
+            const word = document.getElementById('videoUrl').value;
+            const link = 'https://www.8090g.cn/?url=' + word;
+            window.open(link, '_blank');
+        }
+        
+        function clearInput() {
+            document.getElementById('videoUrl').value = '';
+        }
+    </script>
+</body>
+</html>
